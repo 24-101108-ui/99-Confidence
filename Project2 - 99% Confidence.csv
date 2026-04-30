@@ -1,0 +1,127 @@
+Uni Student,Age,Sleep_per_night,Sleep_quality,Caffeine_per_day,Caffeine_time,Caffeine_4hr_before_sleep,Caffeine_affects_sleep
+Yes,20,9,Average,4 or more,Evening,Yes,Yes
+Yes,20,6,Average,1,Morning,No,Yes
+Yes,18,5,Average,2,Afternoon,Yes,Not sure
+Yes,20,9,Average,2,Morning,Yes,Not sure
+Yes,20,8,Average,2,Morning,No,Yes
+Yes,20,9,Poor,1,Morning,No,No
+Yes,20,6,Average,1,Morning,No,Not sure
+Yes,19,8,Poor,0,Morning,No,Yes
+Yes,21,5,Poor,1,Late night,No,Yes
+Yes,19,6,Average,2,Morning,No,Yes
+Yes,19,9,Average,0,Afternoon,No,Not sure
+No,26,6,Good,2,Morning,Yes,Not sure
+Yes,19,7,Average,1,Evening,Yes,Not sure
+Yes,20,7,Average,1,Morning,No,Yes
+Yes,19,6,Good,1,Morning,No,No
+No,29,5,Poor,2,Morning,No,Not sure
+No,25,8,Good,3,Morning,Yes,Not sure
+Yes,19,8,Good,2,Morning,Yes,Yes
+No,22,7,Poor,3,Morning,Yes,Not sure
+Yes,19,6,Average,4 or more,Afternoon,Yes,Not sure
+No,28,6,Average,3,Afternoon,Yes,Yes
+Yes,19,8,Average,1,Morning,No,Yes
+No,23,6,Poor,3,Morning,Yes,Yes
+No,23,6,Average,1,Evening,Yes,No
+Yes,18,9,Average,2,Evening,No,Not sure
+Yes,19,5,Poor,2,Morning,No,Not sure
+Yes,19,6,Average,1,Afternoon,No,Yes
+No,22,8,Good,3,Morning,No,Not sure
+Yes,,8,Poor,2,Morning,Yes,Yes
+Yes,19,5,Average,2,Morning,Yes,No
+No,,7,Average,3,Evening,Yes,No
+Yes,20,5,Poor,1,Morning,No,Yes
+Yes,19,4,Poor,2,Late night,Yes,Not sure
+Yes,19,7,Poor,1,Morning,Yes,No
+Yes,19,18,Very good,3,Late night,Yes,No
+No,16,8,Good,1,Evening,No,Yes
+Yes,20,7,Average,2,Morning,Yes,Yes
+Yes,20,7,Good,4 or more,Morning,Yes,No
+Yes,19,7,Average,1,Afternoon,No,Yes
+No,26,8,Average,2,Morning,Yes,Not sure
+Yes,20,6,Average,2,Morning,Yes,Yes
+Yes,20,7,Average,2,Morning,Yes,Not sure
+No,24,6,Poor,1,Morning,No,No
+No,30,7,Good,1,Afternoon,No,Yes
+No,25,8,Good,1,Morning,No,Not sure
+Yes,20,6,Average,2,Afternoon,Yes,Yes
+No,26,6,Average,3,Afternoon,Yes,Not sure
+No,39,6,Average,1,Morning,No,No
+Yes,21,6,Average,2,Late night,Yes,Yes
+Yes,20,7,Average,2,Morning,No,Yes
+No,,6,Average,3,Afternoon,Yes,Not sure
+No,42,6,Poor,2,Morning,No,No
+Yes,19,7,Good,4 or more,Evening,Yes,Not sure
+No,,5,Average,2,Morning,Yes,No
+Yes,18,7,Poor,0,Morning,No,Yes
+No,25,9,Good,3,Evening,Yes,No
+Yes,20,6,Very poor,2,Evening,Yes,Yes
+Yes,19,7,Good,0,Afternoon,No,No
+Yes,20,6,Average,1,Morning,No,Yes
+No,24,8,Average,2,Morning,No,Not sure
+Yes,20,7,Average,2,Morning,Yes,Yes
+Yes,19,7,Average,1,Evening,No,Not sure
+Yes,19,6,Average,3,Late night,Yes,Yes
+Yes,19,6,Average,1,Morning,Yes,No
+Yes,20,8,Good,1,Morning,No,No
+Yes,20,7,Good,1,Morning,No,Not sure
+Yes,18,6,Good,2,Morning,No,No
+Yes,20,5,Average,3,Morning,No,Not sure
+No,19,7,Good,1,Morning,No,Yes
+Yes,18,7,Good,1,Late night,No,No
+Yes,20,7,Poor,1,Afternoon,Yes,Not sure
+No,25,6,Average,4 or more,Morning,Yes,Not sure
+No,,9,Average,2,Morning,No,Not sure
+Yes,20,9,Good,1,Afternoon,No,Yes
+Yes,22,9,Good,2,Afternoon,No,No
+Yes,19,9,Good,2,Morning,Yes,No
+Yes,18,4,Poor,0,Late night,No,Not sure
+No,,6,Average,1,Morning,No,Yes
+Yes,22,8,Good,2,Morning,No,Yes
+No,24,8,Good,0,Morning,No,Yes
+No,17,8,Average,1,Morning,No,Not sure
+No,18,7,Average,4 or more,Morning,No,No
+No,18,10,Good,2,Evening,No,Not sure
+Yes,,8,Average,4 or more,Afternoon,Yes,Yes
+No,26,5,Very poor,3,Afternoon,Yes,Yes
+No,,8,Average,1,Late night,Yes,No
+Yes,18,6,Good,1,Evening,No,Yes
+Yes,18,7,Average,1,Afternoon,No,Not sure
+No,19,6,Average,2,Afternoon,No,No
+No,19,6,Average,4 or more,Morning,Yes,No
+Yes,,6,Poor,2,Evening,Yes,No
+Yes,19,9,Average,2,Evening,Yes,Not sure
+No,18,9,Good,3,Evening,Yes,No
+Yes,19,9,Good,2,Afternoon,No,No
+No,19,8,Good,2,Afternoon,No,Yes
+Yes,19,12,Very good,2,Morning,Yes,No
+Yes,21,6,Poor,2,Late night,Yes,Yes
+Yes,18,5,Poor,3,Late night,Yes,Not sure
+Yes,19,8,Average,1,Morning,Yes,Not sure
+No,17,10,Average,1,Afternoon,Yes,Yes
+Yes,19,8,Average,1,Evening,No,No
+No,24,8,Poor,2,Morning,No,Not sure
+Yes,,9,Poor,3,Morning,Yes,Yes
+No,18,6,Average,0,Afternoon,No,Yes
+No,20,5,Poor,2,Morning,Yes,Yes
+No,23,6,Average,2,Morning,No,Yes
+Yes,20,5,Poor,0,,No,No
+Yes,20,5,Poor,4 or more,Morning,Yes,Yes
+Yes,19,5,Average,1,Afternoon,No,Not sure
+Yes,19,8,Good,2,Morning,No,Yes
+Yes,19,7,Average,0,Morning,No,Yes
+Yes,19,8,Good,0,,,
+Yes,20,8,Good,0,Morning,No,Not sure
+Yes,,5,Very good,2,Morning,Yes,Not sure
+Yes,19,5,Average,1,Afternoon,Yes,No
+Yes,19,7,Good,1,Afternoon,Yes,No
+Yes,20,6,Average,1,Late night,Yes,Not sure
+Yes,19,7,Average,0,,,
+Yes,,7,Average,2,Morning,No,Yes
+Yes,,7,Good,2,Morning,No,Yes
+Yes,21,6,Average,1,Morning,No,Yes
+Yes,20,5,Average,0,,,
+Yes,20,8,Good,1,Morning,No,Yes
+Yes,20,4,Very poor,0,Late night,Yes,No
+Yes,,7,Poor,1,Afternoon,Yes,Yes
+No,26,5,Poor,4 or more,Morning,No,Yes
